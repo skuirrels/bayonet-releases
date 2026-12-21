@@ -1,0 +1,15 @@
+{
+  "version": "0.1.50",
+  "notes": "- **C# live templates:** type an abbreviation such as `ctor`, `prop`, `foreach`, `try`, `using`, `cw` or `fact` and press Tab. There are 35, listed in Settings › Editor › Live Templates.\n- **C# postfix templates:** type `.if`, `.var`, `.foreach`, `.nn`, `.await` and others after an expression and press Tab. They also work on awaited calls, comparisons such as `items.Count == 0.if`, and LINQ chains over several lines.\n- **Postfix completion in every language:** expressions over several lines keep their indentation, and Tab expands a postfix key typed in full instead of inserting a loosely matching member.\n\nmacOS builds are not notarised yet: the first time, right-click Bayonet in Applications and choose **Open**.",
+  "pub_date": "2026-12-21T21:55:14Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaTlsU0hFSkFRV05qNTFyUkRxTjI2Z3Ayd1V1WXJ5ZEtIZkplYWJRUHZveVgzdFAveWFTbUIvdkw1V1lubDh0c1ZHT0xhVDZLQkd0T3hUd2p1S0xEaWc5d1pCTDFYOHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5Mzg1CWZpbGU6QmF5b25ldC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUwCldEWHRKU2tOZDY4TWRSRDRpcEswd3FXVGlYZUcxMzg2d3MvYkRBUHFERFFrL1hRVC85Y20wNXNqMjZ6bk5ncDNhZG1LODE1eWZSRG1PSElMckEvZkRRPT0K",
+      "url": "https://skuirrels.github.io/bayonet-releases/Bayonet-macOS-AppleSilicon.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaTlsU0hFSkFRV05qNTFyUkRxTjI2Z3Ayd1V1WXJ5ZEtIZkplYWJRUHZveVgzdFAveWFTbUIvdkw1V1lubDh0c1ZHT0xhVDZLQkd0T3hUd2p1S0xEaWc5d1pCTDFYOHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5Mzg1CWZpbGU6QmF5b25ldC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUwCldEWHRKU2tOZDY4TWRSRDRpcEswd3FXVGlYZUcxMzg2d3MvYkRBUHFERFFrL1hRVC85Y20wNXNqMjZ6bk5ncDNhZG1LODE1eWZSRG1PSElMckEvZkRRPT0K",
+      "url": "https://skuirrels.github.io/bayonet-releases/Bayonet-macOS-AppleSilicon.app.tar.gz"
+    }
+  }
+}
